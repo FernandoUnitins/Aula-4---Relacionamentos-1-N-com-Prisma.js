@@ -4,11 +4,11 @@ const prisma = new PrismaClient();
 async function main() {
   const newAuthor = await prisma.authors.create({
     data: {
-      name: 'Fernando Veríssimo3',
+      name: 'Fernando Veríssimo',
       books: {
         create: [
-          { name: 'Comédias da Vida Privada3' },
-          { name: 'Comédias para se Ler na Escola3' },
+          { name: 'Comédias da Vida Privada' },
+          { name: 'Comédias para se Ler na Escola' },
         ],
       },
     },
@@ -22,7 +22,7 @@ async function main() {
 
 main()
   .catch(e => {
-    console.error('Erro no seed:', e);
+    console.error('Erro:', e);
     process.exit(1);
   })
   .finally(async () => {
