@@ -1,0 +1,17 @@
+const { PrismaClient } = require('@prisma/client');
+
+const prisma = new PrismaClient();
+
+async function main() {
+  const result = await prisma.courses.create({
+    data: {
+      name: 'Curso de Java II',
+      duration: 300,
+      description: 'Curso de POO com Java',
+    },
+  });
+
+  console.log(result);
+}
+
+main();
